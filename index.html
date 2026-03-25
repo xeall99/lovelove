@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Moment For You 💕</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Intro Section -->
+        <section class="intro-section" id="introSection">
+            <div class="intro-content">
+                <h1 class="main-title">BENTAAARRRR, ADA SESUATUU NIHHH</h1>
+                <p class="intro-text">Aku ada sesuatu taaukk 🎁</p>
+                <button class="start-btn" onclick="startJourney()">Pencet aja dehhh</button>
+            </div>
+        </section>
+
+        <!-- Flower Growing Section -->
+        <section class="flower-section" id="flowerSection" style="display: none;">
+            <div class="flower-container">
+                <div class="heart-above">💗</div>
+                <svg class="flower" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Stem -->
+                    <line class="stem" x1="50" y1="120" x2="50" y2="50" stroke="#3d7c1f" stroke-width="3" stroke-linecap="round"/>
+                    
+                    <!-- Leaves -->
+                    <ellipse class="leaf leaf-left" cx="35" cy="80" rx="10" ry="18" fill="#4a9c2c" transform="rotate(-35 35 80)" />
+                    <ellipse class="leaf leaf-right" cx="65" cy="85" rx="10" ry="18" fill="#5ab83c" transform="rotate(35 65 85)" />
+                    
+                    <!-- Outer Petals (12 petals in circle) -->
+                    <circle class="petal petal-1" cx="50" cy="15" r="7.5" fill="#ff69b4"/>
+                    <circle class="petal petal-2" cx="61" cy="19" r="7.5" fill="#fff69f"/>
+                    <circle class="petal petal-3" cx="68" cy="28" r="7.5" fill="#ff85c1"/>
+                    <circle class="petal petal-4" cx="71" cy="40" r="7.5" fill="#fff69f"/>
+                    <circle class="petal petal-5" cx="68" cy="52" r="7.5" fill="#ff69b4"/>
+                    <circle class="petal petal-6" cx="61" cy="61" r="7.5" fill="#fff69f"/>
+                    <circle class="petal petal-7" cx="50" cy="65" r="7.5" fill="#ff85c1"/>
+                    <circle class="petal petal-8" cx="39" cy="61" r="7.5" fill="#fff69f"/>
+                    <circle class="petal petal-9" cx="32" cy="52" r="7.5" fill="#ff69b4"/>
+                    <circle class="petal petal-10" cx="29" cy="40" r="7.5" fill="#fff69f"/>
+                    <circle class="petal petal-11" cx="32" cy="28" r="7.5" fill="#ff85c1"/>
+                    <circle class="petal petal-12" cx="39" cy="19" r="7.5" fill="#fff69f"/>
+                    
+                    <!-- Inner Petals (softer layer) -->
+                    <circle class="inner-petal inner-1" cx="50" cy="25" r="5" fill="#ffb3d9"/>
+                    <circle class="inner-petal inner-2" cx="61" cy="31" r="5" fill="#fff6b3"/>
+                    <circle class="inner-petal inner-3" cx="63" cy="43" r="5" fill="#ffb3d9"/>
+                    <circle class="inner-petal inner-4" cx="57" cy="55" r="5" fill="#fff6b3"/>
+                    <circle class="inner-petal inner-5" cx="45" cy="59" r="5" fill="#ffb3d9"/>
+                    <circle class="inner-petal inner-6" cx="33" cy="53" r="5" fill="#fff6b3"/>
+                    <circle class="inner-petal inner-7" cx="31" cy="40" r="5" fill="#ffb3d9"/>
+                    <circle class="inner-petal inner-8" cx="37" cy="29" r="5" fill="#fff6b3"/>
+                    
+                    <!-- Center -->
+                    <circle class="flower-center" cx="50" cy="40" r="6" fill="#ffd700"/>
+                    <circle class="flower-center-inner" cx="50" cy="40" r="3" fill="#ffed4e"/>
+                </svg>
+                <p class="flower-text">Cuma mekar pas ada kamuu lhoo >< 🌸</p>
+            </div>
+            <button class="next-btn" onclick="revealGift()">Lanjuttt</button>
+        </section>
+
+        <!-- Gift Section -->
+        <section class="gift-section" id="giftSection" style="display: none;">
+            <div class="gift-wrapper">
+                <div class="gift-box" onclick="openGift()" id="giftBox">
+                    <div class="gift-top">
+                        <div class="bow"></div>
+                    </div>
+                    <div class="gift-body"></div>
+                    <p class="click-text">Cobaa bukak ini!! 🎁</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section class="message-section" id="messageSection" style="display: none;">
+            <div class="message-card">
+                <div class="card-content">
+                    <h2>Haiii sayaangg 💕</h2>
+                    <p>Just like this flower that grew for you,</p>
+                    <p>my feelings for you grow every single day.</p>
+                    <br/>
+                    <p>You make my heart bloom in ways I never imagined.</p>
+                    <p>Thank you for being the most amazing person in my life.</p>
+                    <br/>
+                    <p style="font-style: italic;">Forever yours,</p>
+                    <p style="font-style: italic;">With all my love ❤️</p>
+                </div>
+                <button class="restart-btn" onclick="restart()">Ulanginn aja</button>
+            </div>
+        </section>
+
+        <!-- Floating hearts -->
+        <div class="hearts-container" id="heartsContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

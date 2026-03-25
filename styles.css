@@ -1,0 +1,492 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ff4757 0%, #ff6b7a 50%, #ff847e 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    position: relative;
+}
+
+/* Intro Section */
+.intro-section {
+    text-align: center;
+    animation: fadeIn 0.8s ease-in;
+}
+
+.intro-content {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 60px 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.main-title {
+    font-size: 3em;
+    color: #764ba2;
+    margin-bottom: 20px;
+    animation: slideDown 0.8s ease-out;
+}
+
+.intro-text {
+    font-size: 1.5em;
+    color: #555;
+    margin-bottom: 40px;
+    animation: slideUp 0.8s ease-out 0.2s both;
+}
+
+.start-btn, .next-btn, .restart-btn {
+    padding: 15px 40px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    animation: slideUp 0.8s ease-out 0.4s both;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.start-btn:hover, .next-btn:hover, .restart-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.start-btn:active, .next-btn:active, .restart-btn:active {
+    transform: translateY(-1px);
+}
+
+/* Flower Section */
+.flower-section {
+    text-align: center;
+    animation: fadeIn 0.8s ease-in;
+}
+
+.flower-container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 60px 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.heart-above {
+    font-size: 2em;
+    margin-bottom: 20px;
+    animation: popIn 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.flower {
+    width: 200px;
+    height: 240px;
+    margin: 0 auto 30px;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.2));
+}
+
+.stem {
+    animation: growStem 1.5s ease-out forwards;
+}
+
+.leaf {
+    opacity: 0;
+}
+
+.leaf-left {
+    animation: growLeaf 1.2s ease-out 0.4s forwards;
+    transform-origin: 35px 80px;
+}
+
+.leaf-right {
+    animation: growLeaf 1.2s ease-out 0.6s forwards;
+    transform-origin: 65px 85px;
+}
+
+.petal {
+    opacity: 0;
+    transform-origin: 50px 40px;
+    animation: bloomPetal 1.2s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.petal-1 { animation-delay: 0.3s; }
+.petal-2 { animation-delay: 0.4s; }
+.petal-3 { animation-delay: 0.5s; }
+.petal-4 { animation-delay: 0.6s; }
+.petal-5 { animation-delay: 0.7s; }
+.petal-6 { animation-delay: 0.8s; }
+.petal-7 { animation-delay: 0.9s; }
+.petal-8 { animation-delay: 1s; }
+.petal-9 { animation-delay: 1.1s; }
+.petal-10 { animation-delay: 1.2s; }
+.petal-11 { animation-delay: 1.3s; }
+.petal-12 { animation-delay: 1.4s; }
+
+.inner-petal {
+    opacity: 0;
+    transform-origin: 50px 40px;
+    animation: bloomInnerPetal 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.inner-1 { animation-delay: 1.2s; }
+.inner-2 { animation-delay: 1.3s; }
+.inner-3 { animation-delay: 1.4s; }
+.inner-4 { animation-delay: 1.5s; }
+.inner-5 { animation-delay: 1.6s; }
+.inner-6 { animation-delay: 1.7s; }
+.inner-7 { animation-delay: 1.8s; }
+.inner-8 { animation-delay: 1.9s; }
+
+.flower-center {
+    opacity: 0;
+    animation: bloom 0.8s ease-out 2s forwards;
+}
+
+.flower-center-inner {
+    opacity: 0;
+    animation: bloom 0.8s ease-out 2.3s forwards;
+}
+
+.flower-text {
+    font-size: 1.3em;
+    color: #764ba2;
+    margin-top: 20px;
+    animation: fadeIn 0.8s ease-in 2.5s both;
+}
+
+/* Gift Section */
+.gift-section {
+    text-align: center;
+    animation: fadeIn 0.8s ease-in;
+}
+
+.gift-wrapper {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 60px 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.gift-box {
+    width: 200px;
+    height: 200px;
+    margin: 40px auto;
+    perspective: 1000px;
+    cursor: pointer;
+    animation: floatBox 3s ease-in-out infinite;
+}
+
+.gift-top {
+    position: relative;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(135deg, #ff1744 0%, #ff5252 100%);
+    border-radius: 5px 5px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.gift-body {
+    width: 100%;
+    height: 60%;
+    background: linear-gradient(135deg, #ffd54f 0%, #ffb300 100%);
+    border-radius: 0 0 5px 5px;
+    position: relative;
+    box-shadow: inset -5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.bow {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #ff1744 0%, #ff5252 100%);
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 
+        -35px 0 0 -20px #ff1744,
+        35px 0 0 -20px #ff1744,
+        -15px 15px 0 -8px #ff5252,
+        15px 15px 0 -8px #ff5252;
+}
+
+.click-text {
+    color: #764ba2;
+    font-size: 1.1em;
+    margin-top: 20px;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+.gift-box.opened .gift-top {
+    transform: rotateX(90deg);
+    opacity: 0;
+}
+
+.gift-box.opened .gift-body {
+    background: linear-gradient(135deg, #ff1744 0%, #ff5252 100%);
+    animation: explode 0.6s ease-out forwards;
+}
+
+/* Message Section */
+.message-section {
+    animation: fadeIn 0.8s ease-in;
+}
+
+.message-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 60px 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.card-content {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.card-content h2 {
+    font-size: 2.5em;
+    color: #764ba2;
+    margin-bottom: 30px;
+    animation: slideDown 0.8s ease-out;
+}
+
+.card-content p {
+    font-size: 1.2em;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.card-content p:nth-of-type(1) {
+    animation-delay: 0.2s;
+}
+
+.card-content p:nth-of-type(2) {
+    animation-delay: 0.4s;
+}
+
+.card-content p:nth-of-type(3) {
+    animation-delay: 0.6s;
+}
+
+.card-content p:nth-of-type(4) {
+    animation-delay: 0.8s;
+}
+
+.card-content p:nth-of-type(5) {
+    animation-delay: 1s;
+}
+
+.card-content p:nth-of-type(6) {
+    animation-delay: 1.2s;
+}
+
+/* Floating Hearts */
+.hearts-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    color: #ff69b4;
+    font-size: 1.5em;
+    animation: float 3s ease-in forwards;
+    opacity: 0.8;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes growStem {
+    from {
+        stroke-dasharray: 70;
+        stroke-dashoffset: 70;
+        opacity: 0;
+    }
+    to {
+        stroke-dasharray: 70;
+        stroke-dashoffset: 0;
+        opacity: 1;
+    }
+}
+
+@keyframes growLeaf {
+    from {
+        opacity: 0;
+        transform: scale(0) rotate(-45deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+@keyframes bloomPetal {
+    from {
+        opacity: 0;
+        r: 0;
+        transform: scale(0) translate(0, 0);
+    }
+    to {
+        opacity: 1;
+        r: 7.5;
+        transform: scale(1) translate(0, 0);
+    }
+}
+
+@keyframes bloomInnerPetal {
+    from {
+        opacity: 0;
+        r: 0;
+        transform: scale(0);
+    }
+    to {
+        opacity: 1;
+        r: 5;
+        transform: scale(1);
+    }
+}
+
+@keyframes bloom {
+    from {
+        opacity: 0;
+        r: 0;
+    }
+    to {
+        opacity: 1;
+        r: 6;
+    }
+}
+
+@keyframes popIn {
+    0% {
+        opacity: 0;
+        transform: scale(0) translateY(-20px);
+    }
+    70% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes floatBox {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 0.7;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+@keyframes explode {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-100vh) translateX(100px);
+        opacity: 0;
+    }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .main-title {
+        font-size: 2em;
+    }
+
+    .intro-text {
+        font-size: 1.2em;
+    }
+
+    .intro-content, .flower-container, .gift-wrapper, .message-card {
+        padding: 40px 25px;
+    }
+
+    .card-content h2 {
+        font-size: 1.8em;
+    }
+
+    .card-content p {
+        font-size: 1em;
+    }
+}
